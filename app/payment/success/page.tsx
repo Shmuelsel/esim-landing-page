@@ -24,7 +24,7 @@ export default function PaymentSuccessPage() {
         </div>
 
         <h1 className="mb-3 text-2xl font-bold text-slate-900">התשלום התקבל</h1>
-        <p className="mb-7 leading-relaxed text-slate-600">מעבירים אותך חזרה לאפליקציה.</p>
+        <p className="mb-7 leading-relaxed text-slate-600">לחצו על הכפתור כדי לחזור לאפליקציה.</p>
 
         <a
           href="esimapp://payment/success"
@@ -34,7 +34,7 @@ export default function PaymentSuccessPage() {
         </a>
 
         <p className="mt-5 text-sm leading-relaxed text-slate-500">
-          החבילה שלך מופקת ברגעים אלה ותופיע במסך &rlm;&quot;החבילות שלי&quot;. אין צורך לשלם שוב.
+          ה‑eSIM שלכם מוכן תוך רגעים ויופיע במסך &rlm;&quot;ה‑eSIM שלי&quot;. אין צורך לשלם שוב.
         </p>
       </div>
     </main>
