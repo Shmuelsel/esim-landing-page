@@ -46,7 +46,7 @@ export const siteConfig = {
   },
 
   /** Shown on every legal page. Update whenever the policies change. */
-  legalLastUpdated: '11 באוגוסט 2026',
+  legalLastUpdated: '31 בדצמבר 2026',
 };
 
 export const mailtoUrl = `mailto:${siteConfig.support.email}`;
